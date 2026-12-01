@@ -1,17 +1,19 @@
 {
   "name": "httydquiz",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy": "echo 'httydquiz.com' > dist/CNAME && npm run build",
-    "deploy": "gh-pages -d dist --add"
+    "icons": "node scripts/generate-icons.mjs",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist --dotfiles"
   },
   "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
@@ -25,6 +27,10 @@
     "eslint-plugin-react-refresh": "^0.4.19",
     "gh-pages": "^6.3.0",
     "globals": "^16.0.0",
+    "sharp": "^0.35.6",
     "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
