@@ -4,7 +4,7 @@ import {FAQ} from "./content/faq.js";
 const esc = (s) =>
     String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-const shortName = (route) => route.title.split(/ | |: /)[0];
+const shortName = (route) => route.title.split(/ \| |: /)[0];
 
 function structuredData(route, url) {
     const website = {
@@ -12,7 +12,8 @@ function structuredData(route, url) {
         "@id": `${SITE.url}/#website`,
         url: `${SITE.url}/`,
         name: SITE.name,
-        description: "A free, unofficial How to Train Your Dragon quiz where you race the clock to name every dragon.",
+        alternateName: ["How to Train Your Dragon Quiz", "HTTYD Dragon Quiz", "HTTYD Trivia"],
+        description: "A free, unofficial How to Train Your Dragon quiz and HTTYD trivia game where you race the clock to name every dragon species.",
         inLanguage: "en",
         publisher: {"@id": `${SITE.url}/#author`},
     };
@@ -33,6 +34,7 @@ function structuredData(route, url) {
             description: route.description,
             applicationCategory: "GameApplication",
             genre: "Trivia quiz",
+            keywords: "HTTYD quiz, How to Train Your Dragon quiz, dragon quiz, name all the dragons, HTTYD dragon list, HTTYD trivia, Toothless, Night Fury",
             operatingSystem: "Any",
             browserRequirements: "Requires JavaScript",
             isAccessibleForFree: true,

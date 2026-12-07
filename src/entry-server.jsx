@@ -4,6 +4,7 @@ import App from "./App.jsx";
 import Home from "./pages/Home.jsx";
 import HowToPlay from "./pages/HowToPlay.jsx";
 import DragonClasses from "./pages/DragonClasses.jsx";
+import DragonList from "./pages/DragonList.jsx";
 import About from "./pages/About.jsx";
 import Contact from "./pages/Contact.jsx";
 import Privacy from "./pages/Privacy.jsx";
@@ -11,7 +12,7 @@ import Cookies from "./pages/Cookies.jsx";
 import Terms from "./pages/Terms.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
-const PAGES = {Home, HowToPlay, DragonClasses, About, Contact, Privacy, Cookies, Terms, NotFound};
+const PAGES = {Home, HowToPlay, DragonClasses, DragonList, About, Contact, Privacy, Cookies, Terms, NotFound};
 
 export function render(route) {
     return renderToString(

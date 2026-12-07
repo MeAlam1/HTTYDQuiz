@@ -2,9 +2,9 @@ export const ROUTES = [
     {
         path: "/",
         page: "Home",
-        title: "HTTYD Quiz: Can You Name Every Dragon?",
+        title: "HTTYD Quiz: How to Train Your Dragon Quiz | Name Every Dragon",
         description:
-            "How many How to Train Your Dragon dragons can you name? Race the clock to name every species from the movies, shows and games. Free, no sign up.",
+            "Free HTTYD quiz: how many How to Train Your Dragon dragons can you name? Race the clock to name every dragon from the movies, shows and games. No sign up.",
         type: "website",
         priority: 1.0,
         changefreq: "weekly",
@@ -12,9 +12,9 @@ export const ROUTES = [
     {
         path: "/how-to-play/",
         page: "HowToPlay",
-        title: "How to Play the HTTYD Dragon Quiz",
+        title: "How to Play the HTTYD Dragon Quiz: Rules, Modes & FAQ",
         description:
-            "How the HTTYD dragon quiz works: the rules, game modes, timer, filters, a few handy tricks and answers to common questions.",
+            "How the How to Train Your Dragon quiz works: rules, game modes, timer, filters, tips for naming every dragon and answers to common questions.",
         type: "article",
         priority: 0.8,
         changefreq: "monthly",
@@ -24,9 +24,19 @@ export const ROUTES = [
         page: "DragonClasses",
         title: "HTTYD Dragon Classes Explained: Strike, Stoker, Boulder & More",
         description:
-            "A fan guide to the eight dragon classes in How to Train Your Dragon: what makes each one tick, dragons you probably know, and how many are in the quiz.",
+            "Every How to Train Your Dragon dragon class explained: Strike, Stoker, Boulder, Tidal, Mystery, Sharp and Tracker, with example dragons from each.",
         type: "article",
         priority: 0.8,
+        changefreq: "monthly",
+    },
+    {
+        path: "/dragons/",
+        page: "DragonList",
+        title: "HTTYD Dragon List: Every How to Train Your Dragon Dragon",
+        description:
+            "The full list of How to Train Your Dragon dragons: every species from the movies, Race to the Edge, Rise of Berk and School of Dragons, sorted by class.",
+        type: "article",
+        priority: 0.9,
         changefreq: "monthly",
     },
     {

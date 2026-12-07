@@ -1240,3 +1240,37 @@ tbody tr:last-child > * {
         display: none;
     }
 }
+
+.dragon-fold {
+    margin-top: 0.5rem;
+}
+
+.dragon-fold > summary h2 {
+    display: inline;
+    margin: 0;
+    font-size: 1.125rem;
+}
+
+.dragon-fold .table-wrap {
+    margin: 0 1rem 1rem;
+}
+
+.spoiler summary {
+    display: inline-block;
+    padding: 0.125rem 0.625rem;
+    border-radius: 999px;
+    background: var(--fire-soft);
+    color: var(--fire);
+    font-weight: 800;
+    font-size: 0.875rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.spoiler summary::-webkit-details-marker {
+    display: none;
+}
+
+.spoiler[open] summary {
+    display: none;
+}

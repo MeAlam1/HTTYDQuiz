@@ -8,7 +8,7 @@ export default function Home() {
 
     return (
         <>
-            <h1 className="home-title">How many <em>How to Train Your Dragon</em> dragons can you name?</h1>
+            <h1 className="home-title"><em>How to Train Your Dragon</em> Quiz: how many dragons can you name?</h1>
 
             <ErrorBoundary label="The quiz">
                 <Quiz/>
@@ -17,7 +17,7 @@ export default function Home() {
             <AdSlot slot="belowQuiz"/>
 
             <div className="panel prose">
-                    <h2>How it works</h2>
+                    <h2>How the HTTYD quiz works</h2>
                     <p>
                         Every circle on the board is a dragon you haven't named yet. Start typing and the clock starts
                         ticking. Get a name right and the dragon pops up, the box clears, and you're straight on to the
@@ -28,6 +28,19 @@ export default function Home() {
                         Sharp, Stoker, Strike, Tidal and Tracker), so you can always see how many of each you've got left.
                         Rather go show by show? Switch the grouping to <em>origin</em> and the board sorts itself by film,
                         series or game instead.
+                    </p>
+
+                    <h2>Which dragons are in the quiz?</h2>
+                    <p>
+                        Every dragon species we could find across the whole franchise. That means the classics like
+                        Toothless the Night Fury, the Light Fury, Stormfly's Deadly Nadder, Hookfang's Monstrous Nightmare,
+                        Meatlug's Gronckle, Barf and Belch's Hideous Zippleback and Cloudjumper the Stormcutter, plus the
+                        giants: the Red Death, the Bewilderbeast and the Screaming Death.
+                    </p>
+                    <p>
+                        It covers all three films (How to Train Your Dragon, HTTYD 2 and The Hidden World), Riders and
+                        Defenders of Berk, Race to the Edge, the comics and the games Rise of Berk and School of Dragons.
+                        Want to study first? The <a href="/dragons/">full HTTYD dragon list</a> has every answer.
                     </p>
 
                     <h2>Pick your challenge</h2>
