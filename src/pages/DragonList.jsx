@@ -1,6 +1,7 @@
 import AdSlot from "../components/AdSlot.jsx";
 import {CtaCard, PageHeader, Prose} from "../components/Page.jsx";
 import {getClasses, getDragons} from "../lib/dragons.js";
+import {PROFILES, profileByName, profilePath} from "../content/dragonProfiles.js";
 
 // One row per species: some dragons appear once per origin in the data.
 function speciesByClass() {
@@ -45,7 +46,32 @@ export default function DragonList() {
                     </ul>
                 </nav>
 
+                <section id="profiles">
+                    <h2>Dragon profiles <span className="h-badge">{PROFILES.length}</span></h2>
+                    <p>
+                        Want more than a name? These are our write-ups of the best known dragons from the films and
+                        TV series: who rides them, what they can do, where they first showed up and a tip for
+                        remembering them in the quiz. These pages do give away answers, so save them for after a run.
+                    </p>
+                    <ul className="profile-grid">
+                        {PROFILES.map((p) => (
+                            <li key={p.slug}>
+                                <a href={profilePath(p)}>
+                                    <strong>{p.name}</strong>
+                                    <span>{p.class} Class · {p.bestKnown}</span>
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                </section>
+
                 <AdSlot slot="inContent"/>
+
+                <h2>Full list by class</h2>
+                <p>
+                    Every species on the quiz board, folded by class with names hidden. Dragons with a profile link
+                    straight to it once revealed.
+                </p>
 
                 {groups.map(([c, rows]) => (
                     <details key={c} id={slug(c)} className="faq__item dragon-fold">
@@ -70,7 +96,9 @@ export default function DragonList() {
                                         <th scope="row">
                                             <details className="spoiler">
                                                 <summary>Show dragon</summary>
-                                                {r.name}
+                                                {profileByName(r.name)
+                                                    ? <a href={profilePath(profileByName(r.name))}>{r.name}</a>
+                                                    : r.name}
                                             </details>
                                         </th>
                                         <td>{r.origins.join(", ")}</td>

@@ -1,10 +1,11 @@
-export function PageHeader({title, lead, crumb, updated}) {
+export function PageHeader({title, lead, crumb, parent, updated}) {
     return (
         <header className="page-head">
             {crumb && (
                 <nav aria-label="Breadcrumb" className="crumbs">
                     <ol>
                         <li><a href="/">Quiz</a></li>
+                        {parent && <li><a href={parent.href}>{parent.label}</a></li>}
                         <li aria-current="page">{crumb}</li>
                     </ol>
                 </nav>

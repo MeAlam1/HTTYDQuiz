@@ -50,7 +50,10 @@ function structuredData(route, url) {
         "@id": `${url}#breadcrumb`,
         itemListElement: [
             {"@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/`},
-            {"@type": "ListItem", position: 2, name: shortName(route), item: url},
+            ...(route.parent
+                ? [{"@type": "ListItem", position: 2, name: route.parent.name, item: absoluteUrl(route.parent.path)}]
+                : []),
+            {"@type": "ListItem", position: route.parent ? 3 : 2, name: shortName(route), item: url},
         ],
     };
     graph.push(breadcrumb);

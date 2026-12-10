@@ -1,3 +1,16 @@
+import {PROFILES, profilePath} from "./content/dragonProfiles.js";
+
+const PROFILE_ROUTES = PROFILES.map((p) => ({
+    path: profilePath(p),
+    page: "DragonProfile",
+    title: `${p.name} | HTTYD ${p.class} Class Dragon Profile`,
+    description: `The ${p.name} from How to Train Your Dragon: ${p.bestKnown}. Abilities, first appearance, class and quiz tips.`.slice(0, 160),
+    type: "article",
+    parent: {path: "/dragons/", name: "Dragon List"},
+    priority: 0.6,
+    changefreq: "monthly",
+}));
+
 export const ROUTES = [
     {
         path: "/",
@@ -85,6 +98,7 @@ export const ROUTES = [
         priority: 0.3,
         changefreq: "yearly",
     },
+    ...PROFILE_ROUTES,
 ];
 
 export const NOT_FOUND = {

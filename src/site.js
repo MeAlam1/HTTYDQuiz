@@ -11,8 +11,8 @@ export const SITE = {
     contactEmail: clean(env.VITE_CONTACT_EMAIL),
     locale: "en_US",
     themeColor: "#0d1424",
-    lastUpdated: "2026-12-01",
-    lastUpdatedLabel: "December 1, 2026",
+    lastUpdated: "2026-12-10",
+    lastUpdatedLabel: "December 10, 2026",
 };
 
 const adClient = clean(env.VITE_ADSENSE_CLIENT);

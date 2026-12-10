@@ -5,7 +5,7 @@ export default function App({path, Page}) {
     return (
         <Layout path={path}>
             <ErrorBoundary label="This page">
-                <Page/>
+                <Page path={path}/>
             </ErrorBoundary>
         </Layout>
     );

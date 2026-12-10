@@ -40,7 +40,11 @@ export default function Home() {
                     <p>
                         It covers all three films (How to Train Your Dragon, HTTYD 2 and The Hidden World), Riders and
                         Defenders of Berk, Race to the Edge, the comics and the games Rise of Berk and School of Dragons.
-                        Want to study first? The <a href="/dragons/">full HTTYD dragon list</a> has every answer.
+                        Want to study first? The <a href="/dragons/">full HTTYD dragon list</a> has every answer, and
+                        there are in-depth profiles of famous dragons like the{" "}
+                        <a href="/dragons/night-fury/">Night Fury</a>,{" "}
+                        <a href="/dragons/deadly-nadder/">Deadly Nadder</a> and{" "}
+                        <a href="/dragons/bewilderbeast/">Bewilderbeast</a>.
                     </p>
 
                     <h2>Pick your challenge</h2>

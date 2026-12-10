@@ -3,6 +3,7 @@ export const loaders = {
     HowToPlay: () => import("./HowToPlay.jsx"),
     DragonClasses: () => import("./DragonClasses.jsx"),
     DragonList: () => import("./DragonList.jsx"),
+    DragonProfile: () => import("./DragonProfile.jsx"),
     About: () => import("./About.jsx"),
     Contact: () => import("./Contact.jsx"),
     Privacy: () => import("./Privacy.jsx"),

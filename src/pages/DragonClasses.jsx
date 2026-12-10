@@ -1,6 +1,12 @@
 import AdSlot from "../components/AdSlot.jsx";
 import {CtaCard, PageHeader, Prose} from "../components/Page.jsx";
 import {getDragons, getOrigins} from "../lib/dragons.js";
+import {profileByName, profilePath} from "../content/dragonProfiles.js";
+
+const ExampleName = ({name}) => {
+    const p = profileByName(name);
+    return p ? <a href={profilePath(p)}>{name}</a> : name;
+};
 
 const CLASS_INFO = [
     {
@@ -99,7 +105,9 @@ export default function DragonClasses() {
                         <p>{c.text}</p>
                         {c.examples.length > 0 && (
                             <p>
-                                <strong>You probably know:</strong> {c.examples.join(", ")}.
+                                <strong>You probably know:</strong> {c.examples.map((n, j) => (
+                                    <span key={n}>{j > 0 && ", "}<ExampleName name={n}/></span>
+                                ))}.
                             </p>
                         )}
                         {i === 2 && <AdSlot slot="inContent"/>}

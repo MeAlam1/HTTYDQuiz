@@ -1274,3 +1274,69 @@ tbody tr:last-child > * {
 .spoiler[open] summary {
     display: none;
 }
+
+.fact-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 0.5rem;
+    margin: 0 0 1.5rem;
+}
+
+.fact-box > div {
+    padding: 0.625rem 0.875rem;
+    background: var(--panel-2);
+    border-radius: var(--tab-r);
+}
+
+.fact-box dt {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+}
+
+.fact-box dd {
+    margin: 0.125rem 0 0;
+    font-weight: 700;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 0.5rem;
+    padding: 0 !important;
+    list-style: none;
+}
+
+.profile-grid li {
+    margin: 0 !important;
+}
+
+.profile-grid a {
+    display: block;
+    height: 100%;
+    padding: 0.625rem 0.875rem;
+    background: var(--panel-2);
+    border-radius: var(--tab-r);
+    text-decoration: none;
+}
+
+.profile-grid a:hover,
+.profile-grid a:focus-visible {
+    outline: 2px solid var(--fire);
+}
+
+.profile-grid strong {
+    display: block;
+}
+
+.profile-grid span {
+    font-size: 0.875rem;
+    color: var(--muted);
+}
+
+.page-note {
+    font-size: 0.875rem;
+    color: var(--muted);
+}
